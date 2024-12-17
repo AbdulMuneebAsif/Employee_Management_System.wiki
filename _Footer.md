@@ -1,7 +1,7 @@
 
 ## Footer
 
-**Project Version**: 1.0.0
+**Project Version**: `1.0.0`
 
 **Acknowledgments**: Special thanks to my teachers and the open-source community.
 
